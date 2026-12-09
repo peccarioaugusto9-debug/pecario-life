@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pecario in Life">
+<meta name="theme-color" content="#b3121c">
+<title>Pecario in Life</title>
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<link rel="icon" href="data:image/png;base64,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">
+<meta name="claude:search" content="Aplicativo pessoal com duas partes: treino de Muay Thai em casa (plano de seis meses rumo à corda verde, sombra guiada com voz, cronômetro de rounds, registro e gráficos de evolução, coach de IA que analisa vídeos) e metas de vida e negócios com progresso, etapas e um mentor de IA. Visual de cartaz de luta tailandês, vermelho e azul, feito para o celular.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: treinador de academia tailandesa, direto e motivador, app de uso diário
+IDEA: o cartaz de luta de Muay Thai (Rajadamnern), faixas fortes e nomes grandes
+PICTURE: o card do treino do dia com o relógio de rounds é a peça principal
+COLOUR and TYPE: vermelho Thai dominante, azul de canto, ouro de cinturão; Anton + Barlow
+LAYOUT: coluna única de celular, cabeçalho em faixa vermelha, navegação fixa embaixo */
+:root{color-scheme:light dark;
+--bg:light-dark(#f6f3ee,#121014);--card:light-dark(#fff,#1d1a20);--ink:light-dark(#17141a,#f3eee8);--mute:light-dark(#6b6470,#a49ca9);
+--line:light-dark(#e6e0d8,#2e2933);--red:#b3121c;--red2:light-dark(#8e0d16,#e0323c);--blue:light-dark(#1f3fbf,#6d8cff);--gold:#f2b705;--ok:light-dark(#127a3a,#4bd17f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Barlow,system-ui,sans-serif;overflow-x:clip;padding-bottom:calc(78px + env(safe-area-inset-bottom))}
+h1,h2,h3,.big{font-family:Anton,Impact,sans-serif;font-weight:400;letter-spacing:.01em;line-height:1.05;margin:0}
+button,input,textarea,select{font:inherit;color:inherit}
+a{color:var(--blue)}
+.top{background:radial-gradient(120% 140% at 100% 0,#d8232d 0,var(--red) 45%,#7e0a12 100%);color:#fff;padding:calc(16px + env(safe-area-inset-top)) 18px 0;position:relative;overflow:hidden}
+.top::after{content:"";display:block;height:8px;margin:14px -18px 0;background:linear-gradient(90deg,#fff 0 33%,#1f3fbf 33% 67%,#fff 67%)}
+.wk{display:flex;gap:6px;margin-top:12px}
+.wk span{flex:1;text-align:center;font-size:12px;font-weight:700;padding:6px 0 7px;border-radius:9px;background:rgba(0,0,0,.18);color:rgba(255,255,255,.8)}
+.wk span.d{background:#fff;color:var(--red)}.wk span.t{outline:2px solid #fff;outline-offset:-2px}
+.top h1{font-size:34px}
+.top p{margin:4px 0 0;opacity:.92;font-weight:500}
+.top svg{position:absolute;right:-20px;top:-10px;width:150px;height:150px;opacity:.18}
+.wrap{max-width:720px;margin:0 auto;padding:14px 14px 28px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px;margin-bottom:14px;box-shadow:0 10px 30px -22px rgba(30,10,20,.45)}
+.hero{border:0;background:linear-gradient(160deg,#1c1838 0,#100d20 70%);color:#fff;padding:20px 18px;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;right:-40px;bottom:-40px;width:180px;height:180px;border-radius:50%;border:22px solid rgba(179,18,28,.55);box-shadow:0 0 0 22px rgba(31,63,191,.35)}
+.hero>*{position:relative}
+.sh{background:#0e0c19;color:#fff;border:0;text-align:center;padding:22px 16px;min-height:340px;display:flex;flex-direction:column;justify-content:center;gap:8px;position:relative;overflow:hidden}
+.sh .cmb{font-family:Anton,Impact,sans-serif;font-size:clamp(34px,11vw,64px);line-height:1.05;text-wrap:balance;min-height:2.1em;display:flex;align-items:center;justify-content:center}
+.sh .dica{color:#ffd76a;font-weight:600;min-height:3em}
+.sh .clk{font-family:Anton;font-size:30px;font-variant-numeric:tabular-nums;color:#ff6b72}
+.sh.rest .clk{color:#8fa6ff}
+.sh .ring{position:absolute;inset:auto;left:50%;top:50%;width:520px;height:520px;margin:-260px 0 0 -260px;border-radius:50%;border:1px solid rgba(255,255,255,.06);pointer-events:none}
+.seg{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0 12px}
+.seg button{border:1px solid var(--line);background:var(--bg);border-radius:10px;padding:9px 12px;min-height:44px;font-weight:700;cursor:pointer}
+.seg button.on{background:var(--red);border-color:var(--red);color:#fff}
+.cl{padding:10px 0;border-top:1px solid var(--line)}.cl:first-child{border-top:0}.cl b{display:block}.cl span{color:var(--mute);font-size:14px}
+@media(prefers-reduced-motion:no-preference){.sh .cmb.new{animation:pop .35s ease-out}@keyframes pop{from{transform:scale(.85);opacity:.2}}}
+.hero h2{font-size:40px}
+.pills{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}
+.pill{background:rgba(255,255,255,.12);border-radius:999px;padding:3px 10px;font-size:14px;font-weight:600;white-space:nowrap}
+.pill.g{background:var(--gold);color:#1a1300}
+.chips{display:flex;gap:6px;overflow-x:auto;padding-bottom:4px;margin-bottom:12px}
+.chip{flex:none;border:1px solid var(--line);background:var(--card);border-radius:999px;padding:9px 14px;min-height:44px;font-weight:600;cursor:pointer}
+.chip.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.blk h3{font-size:22px;margin-bottom:8px;display:flex;justify-content:space-between;gap:8px;align-items:baseline;flex-wrap:wrap}
+.blk h3 small{font-family:Barlow,system-ui,sans-serif;font-size:14px;color:var(--mute);font-weight:600}
+.it{display:grid;grid-template-columns:28px minmax(0,1fr) auto;gap:10px;align-items:center;padding:10px 0;border-top:1px solid var(--line)}
+.it:first-of-type{border-top:0}
+.it input{width:22px;height:22px;accent-color:var(--red)}
+.it b{display:block;font-weight:700}
+.it span{color:var(--mute);font-size:14px}
+.it.done b{text-decoration:line-through;opacity:.55}
+.vid{font-size:14px;font-weight:700;text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:7px 11px;white-space:nowrap}
+.rn{font-family:Anton;color:var(--red2);font-size:18px}
+.note{background:light-dark(#fff6d6,#2a2410);border-radius:10px;padding:10px 12px;font-size:15px;margin:8px 0}
+.timer{text-align:center}
+.clock{font-family:Anton;font-size:clamp(64px,22vw,110px);line-height:1;margin:6px 0;font-variant-numeric:tabular-nums}
+.timer.rest .clock{color:var(--blue)}.timer.work .clock{color:var(--red2)}
+.row{display:flex;gap:8px;flex-wrap:wrap}
+.btn{border:0;border-radius:12px;padding:12px 18px;min-height:48px;font-weight:700;cursor:pointer;background:var(--line)}
+.btn.p{background:var(--red);color:#fff}.btn.b{background:var(--blue);color:#fff}
+.btn:focus-visible,.chip:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+label{font-size:14px;font-weight:600;color:var(--mute);display:block}
+input[type=number],input[type=date],textarea,select{width:100%;font-size:16px;padding:11px;border-radius:10px;border:1px solid var(--line);background:var(--bg);margin-top:4px}
+textarea{min-height:70px;resize:vertical}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px}
+.stat .big{font-size:34px}.stat div:last-child{font-size:13px;color:var(--mute);font-weight:600}
+.bars .br{display:grid;grid-template-columns:64px minmax(0,1fr) 34px;gap:8px;align-items:center;font-size:14px;margin:5px 0}
+.bars .tr{background:var(--line);border-radius:6px;height:16px;overflow:hidden}
+.bars .fl{height:100%;background:var(--red);border-radius:6px}
+.fig{position:relative;height:220px}.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.legend{display:flex;gap:14px;font-size:14px;font-weight:600;margin-top:6px}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:5px;vertical-align:-1px}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{text-align:left;padding:8px 4px;border-bottom:1px solid var(--line)}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+.x{border:0;background:none;color:var(--mute);cursor:pointer;min-width:44px;min-height:44px;font-size:18px}
+.chat{display:flex;flex-direction:column;gap:10px;margin-bottom:12px}
+.msg{padding:10px 13px;border-radius:14px;white-space:pre-wrap;max-width:88%;overflow-wrap:anywhere}
+.msg.u{align-self:flex-end;background:var(--red);color:#fff;border-bottom-right-radius:4px}
+.msg.a{align-self:flex-start;background:var(--card);border:1px solid var(--line);border-bottom-left-radius:4px}
+.thumbs{display:flex;gap:6px;flex-wrap:wrap}.thumbs img{width:64px;height:64px;object-fit:cover;border-radius:8px}
+.cyc{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin:10px 0}
+.cyc div{border-radius:10px;padding:8px;background:var(--line);font-size:13px;font-weight:600}
+.cyc div.on{background:var(--red);color:#fff}
+.cyc b{display:block;font-family:Anton;font-weight:400;font-size:18px}
+nav{position:fixed;left:0;right:0;bottom:0;background:color-mix(in srgb,var(--card) 88%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(5,1fr);padding-bottom:env(safe-area-inset-bottom);z-index:5}
+nav button{border:0;background:none;padding:8px 2px 10px;min-height:58px;font-weight:700;font-size:12px;color:var(--mute);cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:3px}
+nav button svg{width:24px;height:24px}
+nav button.on{color:var(--red2)}
+nav button[hidden]{display:none}
+.noai [data-gask]{display:none}
+.mods{display:flex;gap:4px;background:rgba(0,0,0,.22);border-radius:12px;padding:4px;margin-top:12px}
+.mods button{flex:1;border:0;border-radius:9px;background:none;color:#fff;font-weight:700;min-height:40px;cursor:pointer}
+.mods button.on{background:#fff;color:var(--red)}
+.g{padding:0;overflow:hidden}
+.g summary{list-style:none;cursor:pointer;padding:16px}.g summary::-webkit-details-marker{display:none}
+.g .bd{padding:0 16px 16px}
+.wk[hidden]{display:none}
+.g h3{font-family:Barlow,system-ui,sans-serif;font-weight:700;font-size:19px;line-height:1.25}
+.tag{display:inline-block;font-size:12px;font-weight:700;border-radius:999px;padding:2px 9px;color:#fff;white-space:nowrap}
+.pg{height:10px;border-radius:6px;background:var(--line);overflow:hidden;margin:10px 0 4px}.pg i{display:block;height:100%;border-radius:6px}
+.gm{display:flex;justify-content:space-between;gap:8px;font-size:14px;color:var(--mute);font-weight:600;flex-wrap:wrap}
+.why{font-style:italic;color:var(--mute);margin:4px 0 10px}
+.st{display:flex;gap:10px;align-items:center;padding:8px 0;border-top:1px solid var(--line)}.st input{width:22px;height:22px;accent-color:var(--red);flex:none}.st.done span{text-decoration:line-through;opacity:.55}
+.inl{display:flex;gap:8px;margin-top:8px}.inl input{margin:0}.inl .btn{flex:none}
+input[type=text],select{width:100%;font-size:16px;padding:11px;border-radius:10px;border:1px solid var(--line);background:var(--bg);margin-top:4px}
+.qp{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px}.qp button{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:8px 12px;min-height:40px;font-weight:600;cursor:pointer;font-size:14px;text-align:left}
+.muted{color:var(--mute);font-size:14px}
+.ok{color:var(--ok);font-weight:700}
+@media(prefers-reduced-motion:no-preference){.timer.go .clock{animation:p 1s steps(2) infinite}@keyframes p{50%{opacity:.85}}}
+</style>
+</head>
+<body>
+<header class="top">
+<h1>PECARIO IN LIFE</h1>
+<p id="sub">Muay Thai · plano de 6 meses</p>
+<div class="mods" role="tablist"><button data-mod="mt" class="on">Muay Thai</button><button data-mod="mg">Metas</button></div>
+<div class="wk" id="wk" aria-label="Treinos desta semana"></div>
+</header>
+<main class="wrap" id="view"></main>
+<nav id="nav">
+<button data-m="mt" data-v="hoje" class="on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M9 2h6"/></svg>Hoje</button>
+<button data-m="mt" data-v="plano"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4"/></svg>Plano</button>
+<button data-m="mt" data-v="sombra"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="13" cy="4" r="2"/><path d="M12 7l-2 6 4 3v5M10 13l-3 7M12 8l5 2M12 8L8 6l-3 2"/></svg>Sombra</button>
+<button data-m="mt" data-v="evo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 20h18M5 16l5-5 4 3 6-7"/></svg>Evolução</button>
+<button data-m="mt" data-v="coach"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 5h16v11H9l-5 4z"/></svg>Coach IA</button>
+<button data-m="mg" data-v="metas" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5" fill="currentColor"/></svg>Metas</button>
+<button data-m="mg" data-v="mentor" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 5h16v11H9l-5 4z"/><path d="M9 10h6"/></svg>Mentor IA</button>
+</nav>
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const yt=q=>'https://www.youtube.com/results?search_query='+encodeURIComponent(q);
+const ymd=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+const parse=s=>{const[a,b,c]=s.split('-').map(Number);return new Date(a,b-1,c)};
+const monday=d=>{const x=new Date(d.getFullYear(),d.getMonth(),d.getDate());x.setDate(x.getDate()-((x.getDay()+6)%7));return x};
+const fmt=s=>{const d=parse(s);return String(d.getDate()).padStart(2,'0')+'/'+String(d.getMonth()+1).padStart(2,'0')};
+
+/* ---------- O PLANO ---------- */
+const CYC=[
+{n:'Fundamentos',cor:'Amarela',add:'Golpe certo antes de golpe forte. Volte sempre para a guarda depois de cada combinação. Nas semanas 9 a 12, termine toda combinação com um chute ou joelhada.'},
+{n:'Ritmo de luta',cor:'Verde',add:'Comece cada combinação com uma defesa (bloqueio de chute, esquiva ou aparada), ataque, e depois saia em ângulo. Trabalhe como se o saco revidasse.'}];
+const TOT=26;
+const GR=[
+{cor:'Amarela',hex:'#f2c200',sem:'semanas 1 a 13',it:[
+['a1','Guarda e base certas, voltando para a guarda depois de cada golpe'],['a2','Deslocamento para frente, trás e lados sem cruzar os pés'],
+['a3','Jab, direto, cruzado e uppercut girando o corpo'],['a4','Teep da frente e de trás'],['a5','Chute circular de trás com giro do quadril, nas duas pernas'],
+['a6','Joelhada reta e cotovelo horizontal'],['a7','Bloqueio de chute levantando a canela'],['a8','Combinações de 3 golpes sem perder a base'],
+['a9','5 rounds de 3 min no saco sem parar'],['a10','Teste: 5 barras e 25 flexões seguidas']]},
+{cor:'Verde',hex:'#1c9a4a',sem:'semanas 14 a 26',it:[
+['v1','Chute circular da frente com troca de base'],['v2','Low kick e chute alto com técnica'],['v3','Cotovelos horizontal, ascendente e descendente'],
+['v4','Joelhadas alternadas no clinch'],['v5','Esquiva, aparada e bloqueio, sempre com contra-ataque'],['v6','Fintas e combinações de 5 golpes'],
+['v7','Sair em ângulo depois de combinar'],['v8','8 rounds de 3 min mantendo o ritmo'],['v9','Teste: 10 barras e 40 flexões seguidas'],
+['v10','Coach de IA aprovou o vídeo do seu chute circular e da sua combinação de 5 golpes']]}];
+const PH=[
+{n:'Base',rest:60,txt:'Ritmo moderado, técnica limpa, respiração soltando o ar em cada golpe.'},
+{n:'Volume',rest:45,txt:'Mais rounds, descanso menor. Mantenha o mesmo ritmo do primeiro ao último round.'},
+{n:'Intensidade',rest:30,txt:'A cada minuto do round, 15 segundos no máximo absoluto. Depois volta ao ritmo.'},
+{n:'Descarga + teste',rest:60,txt:'Semana leve para o corpo absorver o ciclo. Faça o teste de evolução na sexta.'}];
+const WARM=[
+{e:'Pular corda',s:'3 rounds de 3 min, 1 min de descanso',v:'como pular corda boxe muay thai'},
+{e:'Mobilidade',s:'3 min: quadril, ombros, tornozelos, pescoço',v:'muay thai mobility warm up'},
+{e:'Sombra leve',s:'1 round de 3 min, só soltando o corpo',v:'muay thai shadow boxing iniciante'}];
+const COOL=[{e:'Alongamento',s:'5 min: posterior, quadril, ombros, panturrilha',v:'alongamento pós treino muay thai'}];
+const DAYS=[
+{k:'seg',dn:'Segunda',t:'Mãos e cotovelos',sub:'Boxe thai no saco',
+r:[['Jab e direto','Jab · Direto · Jab-Jab-Direto','muay thai jab cross technique'],
+['Cruzado','Jab · Direto · Cruzado','muay thai hook technique'],
+['Uppercut','Direto · Uppercut · Cruzado','muay thai uppercut technique'],
+['Cotovelos','Cotovelo horizontal direita e esquerda','muay thai elbow techniques'],
+['Mãos + cotovelo','Jab · Direto · Cotovelo de frente','muay thai punch elbow combo'],
+['Defesa e contra','Esquiva · Direto · Cruzado','muay thai slip counter drill'],
+['Volume de socos','20s forte, 10s leve, sem parar','heavy bag punch volume drill'],
+['Livre só mãos','Misture tudo do dia','muay thai heavy bag boxing'],
+['Último round','Ritmo de luta, só mãos e cotovelos','muay thai heavy bag round']],
+f:[{e:'Barra',b:3,r:['máx','máx','máx'],v:'como fazer barra fixa iniciante'},{e:'Flexão',b:3,r:['15','20','25'],v:'flexão de braço correta'},{e:'Prancha',b:3,r:['40s','60s','75s'],v:'prancha abdominal correta'}],
+fin:{e:'Socos retos sem parar',s:['2 × 1 min','3 × 1 min','3 × 1 min no máximo'],v:'heavy bag punch out finisher'}},
+{k:'ter',dn:'Terça',t:'Chutes e pernas',sub:'Chute é a arma principal do Muay Thai',
+r:[['Teep (chute frontal)','Teep da frente e de trás','muay thai teep tutorial'],
+['Chute circular de trás','Chute de trás com giro do quadril','muay thai roundhouse kick tutorial'],
+['Chute circular da frente','Troca de base + chute da frente','muay thai switch kick tutorial'],
+['Low kick','Chute baixo na coxa do saco','muay thai low kick tutorial'],
+['Mãos para chute','Jab · Direto · Chute de trás','muay thai 1 2 kick combo'],
+['Teep + circular','Teep · Chute circular','muay thai teep roundhouse combo'],
+['Chutes alternados','30s chutes sem parar, 30s ritmo','muay thai kick drill heavy bag'],
+['Chute alto','Chute na altura da cabeça, devagar e certo','muay thai high kick tutorial'],
+['Último round','Só pernas, ritmo de luta','muay thai kicks heavy bag round']],
+f:[{e:'Agachamento',b:3,r:['20','25','30'],v:'agachamento livre correto'},{e:'Afundo',b:3,r:['12 cada','12 cada','15 cada'],v:'afundo exercício correto'},{e:'Panturrilha em pé',b:3,r:['20','25','30'],v:'elevação de panturrilha em pé'}],
+fin:{e:'Chutes circulares (metade cada perna)',s:['50 chutes','80 chutes','100 chutes'],v:'muay thai 100 kicks challenge'}},
+{k:'qua',dn:'Quarta',t:'Combinações',sub:'Mãos e pernas juntas',
+r:[['Jab · Direto · Chute','Fecha a combinação com chute de trás','muay thai 1 2 roundhouse'],
+['Jab · Cruzado · Low kick','Low kick sai depois do cruzado','muay thai hook low kick combo'],
+['Teep · Direto · Cruzado','Teep abre a distância, mãos entram','muay thai teep punch combo'],
+['Direto · Chute · Joelhada','Três armas em sequência','muay thai punch kick knee combo'],
+['Fintas','Finge o teep, entra com direto','muay thai feints tutorial'],
+['Combinação de 5 golpes','Jab · Direto · Cruzado · Direto · Chute','muay thai 5 strike combination'],
+['Livre','Monte as suas combinações','muay thai heavy bag combinations'],
+['Livre a 100%','Tudo com força máxima','muay thai heavy bag hard round'],
+['Último round','Combinações longas sem parar','muay thai heavy bag workout']],
+f:[{e:'Barra pegada supinada',b:3,r:['máx','máx','máx'],v:'barra supinada chin up'},{e:'Flexão diamante',b:3,r:['10','12','15'],v:'flexão diamante correta'},{e:'Burpee',b:3,r:['10','12','15'],v:'burpee correto'}],
+fin:{e:'Corda rápida',s:['2 min','3 min','3 min com 10 duplos'],v:'pular corda rápido boxe'}},
+{k:'qui',dn:'Quinta',t:'Joelhadas e clinch',sub:'Força de pegada e abdômen',
+r:[['Joelhada reta','Puxa o saco e sobe o joelho','muay thai knee strike tutorial'],
+['Joelhadas alternadas','Segurando o saco como no clinch','muay thai clinch knees heavy bag'],
+['Joelhada + cotovelo','Joelhada · Cotovelo horizontal','muay thai knee elbow combo'],
+['Teep + joelhada','Teep para afastar, entra com joelho','muay thai teep knee'],
+['Clinch','Puxa, desequilibra, joelha','muay thai clinch tutorial'],
+['Joelhada saltada','Salto com joelho, aterrissa na guarda','muay thai jumping knee tutorial'],
+['Joelhadas sem parar','30s máximo, 30s ritmo','muay thai knees drill'],
+['Livre no clinch','Tudo de perto','muay thai clinch heavy bag'],
+['Último round','Joelhos e cotovelos, ritmo de luta','muay thai knees elbows bag']],
+f:[{e:'Pendurado na barra',b:3,r:['30s','45s','60s'],v:'dead hang barra pegada'},{e:'Elevação de pernas na barra',b:3,r:['8','12','15'],v:'elevação de pernas na barra'},{e:'Abdominal russo',b:3,r:['20','30','40'],v:'russian twist correto'}],
+fin:{e:'Joelhadas no máximo',s:['3 × 30s','4 × 30s','5 × 30s'],v:'muay thai knee finisher'}},
+{k:'sex',dn:'Sexta',t:'Dia de luta',sub:'Rounds de luta no saco',
+r:[['Só mãos','Como se fosse luta, sempre se movendo','muay thai fight round heavy bag'],
+['Só pernas','Teep, chutes e low kick','muay thai kicks fight round'],
+['Tudo, foco em defesa','Bloqueie chute imaginário antes de atacar','muay thai checking kicks drill'],
+['Tudo, pressão','Andando para frente o round todo','muay thai pressure fighting'],
+['Contra-ataque','Defende e responde na hora','muay thai counter attacks'],
+['Explosão','20s no máximo a cada minuto','muay thai explosive bag drill'],
+['Último round de luta','Tudo que você tem','muay thai last round heavy bag'],
+['Round extra','Técnica limpa cansado','muay thai technique when tired'],
+['Round de campeão','Sem parar um segundo','muay thai championship round bag']],
+f:[{e:'Barra em pirâmide',b:1,r:['1-2-3-2-1','1-2-3-4-3-2-1','1-2-3-4-5-4-3-2-1'],v:'pyramid pull ups'},{e:'Flexões (total do dia)',b:1,r:['60','80','100'],v:'flexão de braço correta'},{e:'Agachamento com salto',b:3,r:['10','12','15'],v:'agachamento com salto correto'}],
+fin:{e:'Tabata de socos',s:['6 × (20s socos / 10s pausa)','8 × (20s / 10s)','8 × (20s / 10s) no máximo'],v:'tabata heavy bag'}}];
+const SH=[
+['m','Jab, direto','Gire o pé de trás no direto: o calcanhar sobe e o quadril vai junto.','muay thai jab cross shadow boxing'],
+['m','Jab, jab, direto','O segundo jab entra com um passo curto do pé da frente.','double jab cross technique'],
+['m','Jab, direto, cruzado','Cruzado com o cotovelo na altura do punho, girando o pé da frente.','jab cross hook technique'],
+['m','Direto, cruzado, direto','Queixo escondido atrás do ombro em cada soco.','cross hook cross combination'],
+['m','Jab, uppercut, cruzado','Abaixe um pouco antes do uppercut sem baixar a outra mão.','jab uppercut hook combo'],
+['m','Esquiva, direto, cruzado','Esquiva pequena: só tire a cabeça da linha e já responda.','slip counter cross hook'],
+['p','Teep','Empurre com a sola do pé e leve o quadril para frente.','muay thai teep tutorial'],
+['p','Chute de trás','Gire o pé de apoio, acerte com a canela e volte para a guarda.','muay thai roundhouse kick tutorial'],
+['p','Troca de base, chute da frente','Troca rápida e baixa, sem pular.','muay thai switch kick'],
+['p','Jab, direto, chute de trás','O direto já gira o quadril: o chute sai desse giro.','1 2 roundhouse kick muay thai'],
+['p','Jab, cruzado, low kick','O cruzado abre o lado, o low kick sai na hora.','hook low kick combo muay thai'],
+['p','Teep, chute de trás','O pé do teep volta para a base antes do chute.','teep roundhouse combo'],
+['p','Bloqueia, chute de trás','Canela alta no bloqueio, mãos na guarda, e responde na hora.','muay thai check and kick counter'],
+['c','Joelhada de trás','Puxe as mãos para baixo e o quadril para frente.','muay thai knee technique'],
+['c','Jab, direto, joelhada','Entre com as mãos, segure a nuca e suba o joelho.','punch knee combo muay thai'],
+['c','Cotovelo, cotovelo','Gire o tronco, cotovelo na altura do queixo.','muay thai elbow combo'],
+['c','Direto, cotovelo de frente','Passo curto para entrar na distância do cotovelo.','cross elbow combo muay thai'],
+['c','Teep, joelhada','O teep afasta, ele volta, você entra com o joelho.','teep knee counter'],
+['t','Jab, direto, cruzado, chute de trás','Quatro golpes sem perder a base: o chute fecha a combinação.','muay thai 4 strike combo'],
+['t','Jab, direto, joelhada, cotovelo','De longe para perto: cada golpe te aproxima.','muay thai punch knee elbow'],
+['t','Finta de teep, direto','Levante só o joelho como se fosse o teep e solte o direto.','muay thai feint teep'],
+['t','Jab, direto, sai pro lado','Depois de combinar, saia em ângulo, nunca reto para trás.','muay thai angle out after combo'],
+['t','Esquiva, cruzado, low kick','Defende, responde com mão e termina embaixo.','slip hook low kick'],
+['t','Bloqueia, direto, chute de trás','Defesa, ataque e chute: o ritmo de luta do ciclo 2.','check cross kick counter muay thai']];
+const SHF={hoje:'Treino do dia',m:'Mãos',p:'Pernas',c:'Joelho e cotovelo',t:'Tudo'};
+const DAYSH={seg:['m'],ter:['p'],qua:['t','p'],qui:['c'],sex:['t','m','p','c']};
+const TESTS=[['pull','Barras seguidas (máx)'],['push','Flexões seguidas (máx)'],['pun','Socos retos em 1 min'],['kick','Chutes circulares em 1 min']];
+
+/* ---------- DADOS ---------- */
+let items=new Map(),col=null,dbOk=false,dbUser=null;
+try{const j=JSON.parse(localStorage.getItem('pil')||'{}');for(const k in j)items.set(k,j[k])}catch(e){}
+const saveLocal=()=>{try{localStorage.setItem('pil',JSON.stringify(Object.fromEntries(items)))}catch(e){}};
+async function put(k,v){items.set(k,v);saveLocal();render();if(col){try{await col.doc(k).set(v)}catch(e){toast('Não salvou na nuvem, ficou só neste aparelho')}}}
+async function del(k){items.delete(k);saveLocal();render();if(col){try{await col.doc(k).delete()}catch(e){}}}
+const logs=()=>[...items.entries()].filter(([k])=>k.startsWith('log-')).map(([k,v])=>({...v,id:k})).sort((a,b)=>a.date<b.date?-1:1);
+const tests=()=>[...items.entries()].filter(([k])=>k.startsWith('test-')).map(([k,v])=>({...v,id:k})).sort((a,b)=>a.date<b.date?-1:1);
+function startDate(){const c=items.get('config');if(c&&c.start)return parse(c.start);const l=logs();return monday(l.length?parse(l[0].date):new Date())}
+function where(d=new Date()){const wk=Math.max(0,Math.floor((monday(d)-startDate())/864e5/7));const w=Math.min(wk,TOT-1);const c=Math.floor(w/13),inC=w%13,p=inC===12?3:Math.floor(inC/4);return{week:wk+1,c,p,inC:inC+1,done:wk>=TOT}}
+function rounds(c,p){if(p===3)return 4;return 5+c+(p>0?1:0)+(p>1?1:0)}
+
+/* ---------- ESTADO DA TELA ---------- */
+let view='hoje',mod='mt',pick=null,checks={},chats={coach:[],mentor:[]},sending=false,pending=[];
+const CH=()=>chats[view==='mentor'?'mentor':'coach'];
+const todayIdx=()=>{const g=new Date().getDay();return g>=1&&g<=5?g-1:-1};
+
+function item(id,name,spec,v){const on=checks[id];return `<div class="it${on?' done':''}"><input type="checkbox" data-ck="${id}" ${on?'checked':''} aria-label="${esc(name)}"><div><b>${esc(name)}</b><span>${esc(spec)}</span></div><a class="vid" href="${yt(v)}" target="_blank" rel="noopener">▶ Vídeo</a></div>`}
+
+function vHoje(){
+const W=where(),ti=todayIdx(),di=pick??(ti<0?0:ti),D=DAYS[di],n=rounds(W.c,W.p),ph=PH[W.p],cy=CYC[W.c],pi=Math.min(W.p,2);
+const today=ymd(new Date()),logged=items.get('log-'+today);
+const shn=W.p>=2?3:2,est=15+shn*4+Math.round(n*(3+ph.rest/60))+12+5+5;
+let h='';
+if(ti<0&&pick==null)h+=`<div class="card"><h2 style="font-size:28px">${new Date().getDay()===6?'Sábado: recuperação ativa':'Domingo: descanso'}</h2><p>${new Date().getDay()===6?'Opcional: 20 min de corda leve ou caminhada e 10 min de alongamento. Nada pesado.':'Descanso total. É no descanso que o corpo fica mais forte.'}</p><p class="muted">Perdeu algum treino na semana? Escolha o dia abaixo e faça agora.</p></div>`;
+h+=`<div class="chips">${DAYS.map((x,i)=>`<button class="chip${i===di&&(pick!=null||ti>=0)?' on':''}" data-day="${i}">${x.dn}</button>`).join('')}</div>`;
+h+=`<div class="card hero"><div class="muted" style="color:#c9c3d6">${D.dn} · ${esc(D.sub)}</div><h2>${esc(D.t)}</h2>
+<div class="pills"><span class="pill g">Semana ${Math.min(W.week,TOT)} de ${TOT}</span><span class="pill">Rumo à corda ${cy.cor.toLowerCase()}</span><span class="pill">${ph.n}</span><span class="pill">≈ ${est} min</span></div>
+<div style="font-size:15px;opacity:.9">${esc(ph.txt)}</div>
+${logged?`<p class="ok" style="color:#7dffb0;margin:10px 0 0">✓ Treino de hoje registrado</p>`:''}</div>`;
+h+=`<div class="card timer" id="tm"></div>`;
+h+=`<div class="card blk"><h3>Aquecimento <small>15 min</small></h3>${WARM.map((x,i)=>item('w'+i,x.e,x.s,x.v)).join('')}</div>`;
+const dsh=SH.filter(x=>DAYSH[D.k].includes(x[0])).slice(0,4);
+h+=`<div class="card blk"><h3>Sombra técnica <small>${shn} × 3 min · 1 min pausa</small></h3><p class="muted" style="margin:0 0 6px">Antes do saco, sombra devagar e perfeita. É aqui que a combinação fica bonita.</p>${dsh.map((x,i)=>item('s'+i,x[1],x[2],x[3])).join('')}<button class="btn p" data-goshadow="1" style="width:100%;margin-top:10px">▶ Sombra guiada (${shn} rounds)</button></div>`;
+h+=`<div class="card blk"><h3>Saco de pancada <small>${n} × 3 min · ${ph.rest}s pausa</small></h3><div class="note"><b>Regra do ciclo ${W.c+1}:</b> ${esc(cy.add)}</div>${D.r.slice(0,n).map((x,i)=>item('r'+i,'R'+(i+1)+' · '+x[0],x[1],x[2])).join('')}</div>`;
+h+=`<div class="card blk"><h3>Força <small>descanso 60–90s</small></h3>${D.f.map((x,i)=>{const s=W.p===3?Math.max(1,x.b-1):x.b+Math.min(W.c,2);return item('f'+i,x.e,(x.b===1&&W.p!==3?'':s+' × ')+x.r[pi],x.v)}).join('')}</div>`;
+h+=`<div class="card blk"><h3>Finalizador</h3>${W.p===3?'<p class="muted">Semana de descarga: sem finalizador.</p>':item('fn',D.fin.e,D.fin.s[pi],D.fin.v)}${COOL.map((x,i)=>item('c'+i,x.e,x.s,x.v)).join('')}</div>`;
+h+=`<div class="card"><h3 style="font-size:24px;margin-bottom:10px">${logged?'Editar registro de hoje':'Registrar treino'}</h3>
+<form id="lf"><div class="grid2"><div><label for="l-r">Rounds no saco</label><input id="l-r" type="number" inputmode="numeric" min="0" max="20" value="${logged?.rounds??n}"></div>
+<div><label for="l-rpe">Esforço (1 a 10)</label><input id="l-rpe" type="number" inputmode="numeric" min="1" max="10" value="${logged?.rpe??7}"></div>
+<div><label for="l-p">Total de barras</label><input id="l-p" type="number" inputmode="numeric" min="0" value="${logged?.pull??''}"></div>
+<div><label for="l-f">Total de flexões</label><input id="l-f" type="number" inputmode="numeric" min="0" value="${logged?.push??''}"></div></div>
+<label for="l-n" style="margin-top:10px">Como foi? (o que ficou difícil, o que melhorou)</label><textarea id="l-n">${esc(logged?.notes??'')}</textarea>
+<div class="row" style="margin-top:12px"><button class="btn p" type="submit">${logged?'Atualizar':'Salvar treino'}</button></div></form></div>`;
+return h;
+}
+
+function vPlano(){
+const W=where(),c=items.get('config');
+const rows=DAYS.map(d=>`<tr><td><b>${d.dn}</b></td><td>${esc(d.t)}</td></tr>`).join('');
+return `<div class="card"><h2 style="font-size:32px">Seus 6 meses de Muay Thai</h2><p>26 semanas, 5 treinos por semana, em 2 ciclos de 13 semanas. O primeiro ciclo te leva ao nível de corda amarela, o segundo ao de corda verde. Cada ciclo aumenta os rounds e muda a regra das combinações, então o mesmo treino fica mais difícil conforme você evolui.</p>
+<div class="cyc" style="grid-template-columns:repeat(2,minmax(0,1fr))">${CYC.map((x,i)=>`<div class="${i===W.c?'on':''}"><b>Ciclo ${i+1}</b>${x.n} · corda ${x.cor.toLowerCase()}</div>`).join('')}</div>
+<p class="muted">Você está na semana ${Math.min(W.week,TOT)}, semana ${W.inC} do ciclo ${W.c+1}.${W.done?' Plano completo! Repita o ciclo 2 mais pesado enquanto treina no CT.':''}</p></div>
+<div class="card"><h3 style="font-size:24px;margin-bottom:6px">Cada ciclo de 13 semanas</h3>
+<table><tr><th>Semanas</th><th>Fase</th><th class="n">Pausa</th></tr>
+<tr><td>1 a 4</td><td>Base</td><td class="n">60s</td></tr><tr><td>5 a 8</td><td>Volume (+1 round)</td><td class="n">45s</td></tr><tr><td>9 a 12</td><td>Intensidade (+1 round)</td><td class="n">30s</td></tr><tr><td>13</td><td>Descarga + teste</td><td class="n">60s</td></tr></table>
+<p class="muted">Rounds no saco: o ciclo 1 vai de 5 a 7, o ciclo 2 de 6 a 8 rounds de 3 minutos.</p></div>
+<div class="card"><h3 style="font-size:24px;margin-bottom:6px">Semana</h3><table>${rows}<tr><td><b>Sábado</b></td><td>Recuperação leve (opcional)</td></tr><tr><td><b>Domingo</b></td><td>Descanso</td></tr></table></div>
+<div class="card"><h3 style="font-size:24px;margin-bottom:6px">Regras do ciclo</h3>${CYC.map((x,i)=>`<p><b>Ciclo ${i+1} · ${x.n}:</b> ${esc(x.add)}</p>`).join('')}</div>
+<div class="card"><h3 style="font-size:24px;margin-bottom:6px">Metas dos 6 meses</h3><p>Ao fim das 26 semanas, o alvo é: 10 barras e 40 flexões seguidas, 8 rounds de 3 minutos no saco sem baixar o ritmo, e todos os itens da corda verde marcados na aba Evolução.</p><p class="muted">A graduação de verdade é dada pelo professor, e a ordem das cordas muda de federação para federação. Aqui a corda é o seu nível de referência: o que um aluno com essa corda costuma dominar.</p>
+<p class="muted">Quando começar na academia, use o dia de academia no lugar do treino daquele dia e registre normalmente.</p></div>
+<div class="card"><label for="sd">Início do plano (segunda-feira)</label><input id="sd" type="date" value="${ymd(startDate())}">
+<p class="muted">${c?'Data salva.':'Ainda não salva: vale a segunda desta semana ou a do seu primeiro treino.'}</p><button class="btn" id="sdb">Salvar data</button></div>
+<p class="muted" style="text-align:center">${dbOk?'Seus dados ficam salvos na sua conta e aparecem em qualquer aparelho.':'Seus dados estão salvos só neste aparelho.'}</p>`;
+}
+
+function weekBars(){const L=logs(),m0=monday(new Date()),out=[];for(let i=7;i>=0;i--){const a=new Date(m0);a.setDate(a.getDate()-7*i);const b=new Date(a);b.setDate(b.getDate()+7);const n=L.filter(l=>{const d=parse(l.date);return d>=a&&d<b}).length;out.push({lab:fmt(ymd(a)),n})}return out}
+function vEvo(){
+const L=logs(),T=tests(),wb=weekBars(),thisW=wb[wb.length-1].n;
+let full=0;for(let i=wb.length-2;i>=0;i--){if(wb[i].n>=5)full++;else break}if(thisW>=5)full++;
+const maxP=Math.max(0,...L.map(l=>+l.pull||0)),rnd=L.reduce((s,l)=>s+(+l.rounds||0),0),shr=[...items.entries()].filter(([k])=>k.startsWith('sh-')).reduce((s,[,v])=>s+(+v.rounds||0),0);
+const tr=TESTS.map(([k,lab])=>{const f=T[0]?.[k],l=T[T.length-1]?.[k];return `<tr><td>${lab}</td><td class="n">${f??'–'}</td><td class="n">${T.length>1?(l??'–'):'–'}</td><td class="n">${T.length>1&&f!=null&&l!=null?((l-f>=0?'+':'')+(l-f)):''}</td></tr>`}).join('');
+return gradCard()+`<div class="stats"><div class="stat"><div class="big">${L.length}</div><div>treinos feitos</div></div><div class="stat"><div class="big">${thisW}/5</div><div>nesta semana</div></div><div class="stat"><div class="big">${rnd}</div><div>rounds no saco</div></div></div><div class="stat" style="margin-top:8px;display:flex;justify-content:space-between;align-items:center"><span style="font-weight:600;color:var(--mute)">rounds de sombra guiada</span><b class="big" style="font-size:34px;font-weight:400">${shr}</b></div>
+<div class="card" style="margin-top:14px"><h3 style="font-size:24px">Treinos por semana</h3><p class="muted">${full?`${full} semana${full>1?'s':''} completa${full>1?'s':''} seguida${full>1?'s':''}.`:'Meta: 5 por semana.'}</p>
+<div class="bars">${wb.map(w=>`<div class="br"><span>${w.lab}</span><div class="tr"><div class="fl" style="width:${Math.min(100,w.n/5*100)}%"></div></div><b class="n" style="text-align:right">${w.n}</b></div>`).join('')}</div></div>
+<div class="card"><h3 style="font-size:24px">Barras e flexões por treino</h3><p class="muted">${L.length<2?'O gráfico aparece a partir do 2º treino registrado.':'Melhor dia de barras: '+maxP}</p><div class="fig" id="lc"${L.length<2?' style="height:0"':''}><svg id="lcs"></svg></div>
+<div class="legend"><span><i style="background:var(--red)"></i>Barras</span><span><i style="background:var(--blue)"></i>Flexões</span></div></div>
+<div class="card"><h3 style="font-size:24px;margin-bottom:6px">Teste de evolução</h3><p class="muted">Faça na semana 13 e na 26 (e no primeiro dia, para ter o ponto de partida). Descanse 3 min entre os testes.</p>
+${T.length?`<table><tr><th>Teste</th><th class="n">1º</th><th class="n">Último</th><th class="n">Δ</th></tr>${tr}</table>`:''}
+<form id="tf" style="margin-top:12px"><div class="grid2">${TESTS.map(([k,lab])=>`<div><label for="t-${k}">${lab}</label><input id="t-${k}" type="number" inputmode="numeric" min="0"></div>`).join('')}</div><button class="btn b" type="submit" style="margin-top:12px">Salvar teste de hoje</button></form></div>
+<div class="card"><h3 style="font-size:24px;margin-bottom:6px">Histórico</h3>${L.length?`<table>${L.slice().reverse().slice(0,40).map(l=>`<tr><td>${fmt(l.date)}</td><td>${esc((DAYS.find(d=>d.k===l.day)||{}).t||'Treino')}${l.notes?`<div class="muted">${esc(l.notes)}</div>`:''}</td><td class="n">${esc(l.rounds)}R</td><td><button class="x" data-del="${esc(l.id)}" aria-label="Apagar">×</button></td></tr>`).join('')}</table>`:'<p class="muted">Nenhum treino registrado ainda. Faça o primeiro hoje!</p>'}</div>`;
+}
+function gradCard(){return GR.map((g,gi)=>{const ok=g.it.filter(([id])=>items.get('grad-'+id)?.ok).length,all=ok===g.it.length;
+return `<div class="card"><div style="display:flex;align-items:center;gap:12px"><svg width="46" height="46" viewBox="0 0 46 46" aria-hidden="true"><circle cx="23" cy="20" r="15" fill="none" stroke="${g.hex}" stroke-width="7"/><path d="M23 35l-6 9M23 35l6 9" stroke="${g.hex}" stroke-width="5" stroke-linecap="round"/></svg>
+<div><h3 style="font-size:26px">Corda ${g.cor}${all?' ✓':''}</h3><div class="muted">${g.sem} · ${ok} de ${g.it.length} requisitos</div></div></div>
+<div class="bars"><div class="tr" style="margin:10px 0"><div class="fl" style="width:${ok/g.it.length*100}%;background:${g.hex}"></div></div></div>
+<details${gi===where().c&&!all?' open':''}><summary style="cursor:pointer;font-weight:700;min-height:32px">Requisitos</summary>${g.it.map(([id,t])=>`<label class="it" style="color:inherit;font-size:16px;font-weight:500"><input type="checkbox" data-gr="${id}" ${items.get('grad-'+id)?.ok?'checked':''}><div>${esc(t)}</div><span></span></label>`).join('')}
+<p class="muted">Marque só quando fizer certo, sem pensar. Na dúvida, grave um vídeo e peça a avaliação do coach.</p></details></div>`}).join('')}
+function drawLine(){const s=$('#lcs');if(!s)return;const L=logs().filter(l=>l.pull!==''&&l.pull!=null||l.push!==''&&l.push!=null).slice(-20);const W=s.clientWidth,H=s.clientHeight;if(L.length<2||!W){s.innerHTML='';return}
+const mx=Math.max(10,...L.map(l=>Math.max(+l.pull||0,+l.push||0)));const pl=30,pr=8,pt=10,pb=24,x=i=>pl+i*(W-pl-pr)/(L.length-1),y=v=>pt+(H-pt-pb)*(1-v/mx);
+const ln=(k,c)=>{const pts=L.map((l,i)=>[x(i),y(+l[k]||0)]);return `<polyline fill="none" stroke="${c}" stroke-width="3" stroke-linejoin="round" points="${pts.map(p=>p.join(',')).join(' ')}"/>`+pts.map(p=>`<circle cx="${p[0]}" cy="${p[1]}" r="3.5" fill="${c}"/>`).join('')};
+const g=[0,.5,1].map(f=>`<line x1="${pl}" x2="${W-pr}" y1="${y(mx*f)}" y2="${y(mx*f)}" stroke="var(--line)"/><text x="${pl-6}" y="${y(mx*f)+4}" text-anchor="end" font-size="12" fill="var(--mute)">${Math.round(mx*f)}</text>`).join('');
+const lb=W<520?'':`<text x="${pl}" y="${H-6}" font-size="12" fill="var(--mute)">${fmt(L[0].date)}</text><text x="${W-pr}" y="${H-6}" text-anchor="end" font-size="12" fill="var(--mute)">${fmt(L[L.length-1].date)}</text>`;
+s.innerHTML=g+ln('push','var(--blue)')+ln('pull','var(--red)')+lb}
+const ro=new ResizeObserver(drawLine);
+
+let S={on:false,r:1,rounds:3,dur:180,ph:'work',left:180,pace:'m',foco:'hoje',voz:true,id:null,next:0,last:-1,cur:null,calls:0};
+const PACE={l:[7,'Lento'],m:[4,'Médio'],r:[2.5,'Rápido']};
+function shPool(){const ti=todayIdx(),D=DAYS[pick??(ti<0?0:ti)];const tags=S.foco==='hoje'?DAYSH[D.k]:S.foco==='t'?['m','p','c','t']:[S.foco];let p=SH.map((x,i)=>i).filter(i=>tags.includes(SH[i][0]));if(where().c===0)p=p.filter(i=>SH[i][1].indexOf('Bloqueia, direto')<0);return p.length?p:SH.map((x,i)=>i)}
+function vSombra(){
+const pool=shPool(),seg=(k,o,cur)=>`<div class="seg">${Object.entries(o).map(([v,l])=>`<button data-s="${k}" data-sv="${v}" class="${String(cur)===v?'on':''}">${esc(Array.isArray(l)?l[1]:l)}</button>`).join('')}</div>`;
+return `<div class="card sh" id="shc"><div class="ring"></div><div class="muted" id="shr" style="color:#b9b3c9"></div><div class="cmb" id="shm"></div><div class="dica" id="shd"></div><div class="clk" id="shk"></div>
+<div class="row" style="justify-content:center"><button class="btn p" id="shgo"></button><button class="btn" id="shst" style="background:#2a2638;color:#fff">Zerar</button></div></div>
+<div class="card"><label>Foco</label>${seg('foco',SHF,S.foco)}<label>Ritmo das chamadas</label>${seg('pace',PACE,S.pace)}
+<label>Rounds</label>${seg('rounds',{2:'2',3:'3',4:'4',5:'5'},S.rounds)}<label>Duração do round</label>${seg('dur',{120:'2 min',180:'3 min'},S.dur)}
+<label>Voz</label>${seg('voz',{1:'Falar as combinações',0:'Só na tela'},S.voz?1:0)}
+<p class="muted">O app chama a combinação, você executa no ar e volta para a guarda. Faça cada golpe completo, girando o quadril e expirando, como se fosse no saco.</p></div>
+<div class="card"><h3 style="font-size:24px;margin-bottom:4px">Combinações deste foco</h3><p class="muted" style="margin-top:0">O detalhe de cada uma é o que melhora a sua técnica.</p>${pool.map(i=>`<div class="cl"><b>${esc(SH[i][1])}</b><span>${esc(SH[i][2])}</span> <a class="vid" style="display:inline-block;margin-top:6px" href="${yt(SH[i][3])}" target="_blank" rel="noopener">▶ Vídeo</a></div>`).join('')}</div>`}
+function shPaint(newCombo){const c=$('#shc');if(!c)return;const fin=S.ph==='end';c.classList.toggle('rest',S.ph==='rest');
+$('#shr').textContent=fin?'Sombra concluída':S.ph==='rest'?'Descanso · próximo round '+(S.r+1)+' de '+S.rounds:S.on||S.calls?'Round '+S.r+' de '+S.rounds:S.rounds+' rounds de '+S.dur/60+' min · '+PACE[S.pace][1].toLowerCase();
+const m=$('#shm');m.textContent=fin?'Boa, guerreiro!':S.ph==='rest'?'Respira':S.cur!=null?SH[S.cur][1]:'Pronto?';if(newCombo){m.classList.remove('new');void m.offsetWidth;m.classList.add('new')}
+$('#shd').textContent=fin?'Rounds de sombra salvos na sua evolução.':S.ph==='rest'?'Solte os ombros e pense na técnica do próximo round.':S.cur!=null?SH[S.cur][2]:'Guarda alta, base firme. Aperte começar.';
+$('#shk').textContent=fin?'':Math.floor(S.left/60)+':'+String(S.left%60).padStart(2,'0');
+$('#shgo').textContent=S.on?'Pausar':fin?'De novo':S.calls?'Continuar':'Começar';}
+let tts=null,ttsTried=false;
+async function say(t){if(!S.voz)return;if(!ttsTried&&window.claude?.use){ttsTried=true;try{tts=await claude.use('tts')}catch(e){tts=null}}
+if(tts){tts.speak(t,{language:'pt-BR',rate:1.15}).catch(()=>{tts=null;sayWeb(t)});return}sayWeb(t)}
+function sayWeb(t){try{const u=new SpeechSynthesisUtterance(t);u.lang='pt-BR';u.rate=1.1;speechSynthesis.cancel();speechSynthesis.speak(u)}catch(e){}}
+function shCall(){const pool=shPool();let i;do{i=pool[Math.floor(Math.random()*pool.length)]}while(pool.length>1&&i===S.last);S.last=i;S.cur=i;S.calls++;say(SH[i][1]);shPaint(true)}
+function shTick(){S.left--;
+if(S.ph==='work'){S.next--;if(S.next<=0&&S.left>2){shCall();S.next=Math.round(PACE[S.pace][0])+1}if(S.left===10)beep(1200,120,3)}
+if(S.left<=0){if(S.ph==='work'){shSave(1);if(S.r>=S.rounds){S.ph='end';shStop();beep(660,600,3);say('Acabou. Muito bem!')}else{S.ph='rest';S.left=60;S.cur=null;beep(660,500,2);say('Descanso')}}
+else{S.r++;S.ph='work';S.left=S.dur;S.next=2;beep(988,700,1);say('Round '+S.r)}}
+shPaint(false)}
+function shStop(){S.on=false;clearInterval(S.id)}
+function shReset(){shStop();Object.assign(S,{r:1,ph:'work',left:S.dur,next:2,cur:null,calls:0,last:-1})}
+function shSave(n){const d=ymd(new Date()),k='sh-'+d,o=items.get(k);put(k,{date:d,rounds:(o?.rounds||0)+n})}
+/* ---------- METAS ---------- */
+const AR={neg:['Negócios','#1f3fbf'],din:['Dinheiro','#127a3a'],mt:['Muay Thai e saúde','#b3121c'],pes:['Pessoal','#8a4fd1'],est:['Estudos','#c77700']};
+let gEdit=null,gOpen=new Set(),gFil='all';
+const goals=()=>[...items.entries()].filter(([k])=>k.startsWith('goal-')).map(([k,v])=>({...v,id:k})).sort((a,b)=>((a.done?1:0)-(b.done?1:0))||((a.deadline||'9')<(b.deadline||'9')?-1:1));
+function gPct(g){if(g.kind==='num'){const t=+g.target||0;return t?Math.max(0,Math.min(100,Math.round((+g.current||0)/t*100))):0}const n=(g.steps||[]).length;return n?Math.round(g.steps.filter(x=>x.d).length/n*100):(g.done?100:0)}
+const nf=v=>Number(v||0).toLocaleString('pt-BR');
+function gVal(g,v){return g.unit&&/^R\$/i.test(g.unit)?'R$ '+nf(v):nf(v)+(g.unit?' '+g.unit:'')}
+function gDays(g){if(!g.deadline)return'';const d=Math.round((parse(g.deadline)-parse(ymd(new Date())))/864e5);return g.done?'':d<0?`atrasada ${-d} dia${d===-1?'':'s'}`:d===0?'prazo hoje':`faltam ${d} dia${d===1?'':'s'}`}
+function vMetas(){
+const G=goals(),act=G.filter(g=>!g.done),avg=act.length?Math.round(act.reduce((s,g)=>s+gPct(g),0)/act.length):0;
+const gradOk=GR.flatMap(g=>g.it).filter(([id])=>items.get('grad-'+id)?.ok).length,gradAll=GR.flatMap(g=>g.it).length;
+const list=G.filter(g=>gFil==='all'||g.area===gFil);
+const E=gEdit&&gEdit!=='new'?items.get(gEdit)||{}:{};
+return `<div class="stats"><div class="stat"><div class="big">${act.length}</div><div>metas ativas</div></div><div class="stat"><div class="big">${avg}%</div><div>progresso médio</div></div><div class="stat"><div class="big">${G.length-act.length}</div><div>conquistadas</div></div></div>
+<div class="card hero" style="margin-top:14px"><div class="muted" style="color:#c9c3d6">Meta automática · Muay Thai</div><h2 style="font-size:30px">Nível corda verde</h2>
+<div class="pg" style="background:rgba(255,255,255,.15)"><i style="width:${gradOk/gradAll*100}%;background:#1c9a4a"></i></div><div style="font-weight:600">${gradOk} de ${gradAll} requisitos · ${logs().length} treinos feitos</div></div>
+${gEdit?gForm(E):`<button class="btn p" data-gnew="1" style="width:100%;margin-bottom:14px">+ Nova meta</button>`}
+<div class="chips"><button class="chip${gFil==='all'?' on':''}" data-gf="all">Todas</button>${Object.entries(AR).map(([k,a])=>`<button class="chip${gFil===k?' on':''}" data-gf="${k}">${a[0]}</button>`).join('')}</div>
+${list.length?list.map(gCard).join(''):`<div class="card"><h3 style="font-size:24px">${G.length?'Nenhuma meta nessa área':'Qual é a sua primeira meta?'}</h3><p class="muted">Escreva o que você quer conquistar, por que isso importa e até quando. Pode ser um valor (faturar R$ 10 mil no mês) ou uma lista de etapas (lançar meu produto). Se travar, o Mentor IA te ajuda a montar.</p></div>`}`}
+function gCard(g){const pc=gPct(g),a=AR[g.area]||AR.pes,dd=gDays(g);
+return `<details class="card g" data-gid="${esc(g.id)}"${gOpen.has(g.id)?' open':''}><summary><div style="display:flex;justify-content:space-between;gap:10px;align-items:flex-start"><h3>${g.done?'✓ ':''}${esc(g.title)}</h3><span class="tag" style="background:${a[1]}">${a[0]}</span></div>
+<div class="pg"><i style="width:${pc}%;background:${a[1]}"></i></div><div class="gm"><span>${pc}%${g.kind==='num'?' · '+esc(gVal(g,g.current))+' de '+esc(gVal(g,g.target)):` · ${(g.steps||[]).filter(x=>x.d).length} de ${(g.steps||[]).length} etapas`}</span><span style="${/atrasada/.test(dd)?'color:var(--red2)':''}">${dd}</span></div></summary>
+<div class="bd">${g.why?`<p class="why">“${esc(g.why)}”</p>`:''}
+${g.kind==='num'?`<form class="inl" data-gupd="${esc(g.id)}"><input type="number" inputmode="decimal" step="any" placeholder="Valor atual" aria-label="Novo valor atual" value="${esc(g.current)}"><button class="btn b" type="submit">Atualizar</button></form>`:''}
+${(g.steps||[]).map((x,i)=>`<label class="st${x.d?' done':''}"><input type="checkbox" data-gst="${esc(g.id)}" data-i="${i}" ${x.d?'checked':''}><span>${esc(x.t)}</span></label>`).join('')}
+<form class="inl" data-gadd="${esc(g.id)}"><input type="text" placeholder="Adicionar etapa" aria-label="Nova etapa"><button class="btn" type="submit">+</button></form>
+<div class="row" style="margin-top:12px"><button class="btn" data-gask="${esc(g.id)}">Pedir plano ao mentor</button><button class="btn" data-ged="${esc(g.id)}">Editar</button><button class="btn" data-gdone="${esc(g.id)}">${g.done?'Reabrir':'Conquistei!'}</button><button class="x" data-del="${esc(g.id)}" aria-label="Apagar meta">×</button></div></div></details>`}
+function gForm(E){const num=(E.kind||'num')==='num';return `<div class="card"><h3 style="font-size:24px;margin-bottom:8px">${gEdit==='new'?'Nova meta':'Editar meta'}</h3><form id="gf">
+<label for="g-t">O que você quer conquistar?</label><input type="text" id="g-t" required maxlength="120" value="${esc(E.title)}" placeholder="Ex.: Faturar R$ 10 mil por mês">
+<div class="grid2" style="margin-top:10px"><div><label for="g-a">Área</label><select id="g-a">${Object.entries(AR).map(([k,a])=>`<option value="${k}"${(E.area||'neg')===k?' selected':''}>${a[0]}</option>`).join('')}</select></div>
+<div><label for="g-d">Prazo</label><input type="date" id="g-d" value="${esc(E.deadline||'')}"></div></div>
+<label for="g-w" style="margin-top:10px">Por que isso importa pra você?</label><input type="text" id="g-w" maxlength="200" value="${esc(E.why)}" placeholder="Ex.: Liberdade pra treinar e viver do digital">
+<label style="margin-top:10px">Como medir</label><div class="seg"><button type="button" data-gk="num" class="${num?'on':''}">Por número</button><button type="button" data-gk="steps" class="${num?'':'on'}">Por etapas</button></div>
+<div id="g-num" ${num?'':'hidden'}><div class="grid2"><div><label for="g-c">Valor atual</label><input type="number" step="any" id="g-c" value="${esc(E.current??0)}"></div><div><label for="g-x">Valor alvo</label><input type="number" step="any" id="g-x" value="${esc(E.target??'')}"></div></div>
+<label for="g-u" style="margin-top:10px">Unidade</label><input type="text" id="g-u" maxlength="20" value="${esc(E.unit??'R$')}" placeholder="R$, clientes, kg, livros..."></div>
+<label for="g-s" style="margin-top:10px">Etapas (uma por linha)</label><textarea id="g-s" placeholder="Ex.: Definir o produto&#10;Gravar as aulas&#10;Montar a página de vendas">${esc((E.steps||[]).map(x=>x.t).join('\n'))}</textarea>
+<div class="row" style="margin-top:12px"><button class="btn p" type="submit">Salvar meta</button><button class="btn" type="button" data-gcancel="1">Cancelar</button></div></form></div>`}
+function gCtx(){const G=goals();const W=where();return `Metas do Pecario (hoje é ${ymd(new Date())}): ${G.length?G.map(g=>`[${(AR[g.area]||AR.pes)[0]}] ${g.title}${g.done?' (CONQUISTADA)':''} – ${gPct(g)}%${g.kind==='num'?` (${gVal(g,g.current)} de ${gVal(g,g.target)})`:''}${g.deadline?', prazo '+g.deadline:''}${g.why?', motivo: '+g.why:''}${(g.steps||[]).length?', etapas: '+g.steps.map(x=>(x.d?'[feito] ':'[ ] ')+x.t).join('; '):''}`).join(' | '):'nenhuma meta cadastrada ainda'}. Muay Thai: semana ${Math.min(W.week,TOT)} de ${TOT} do plano rumo à corda verde, ${logs().length} treinos registrados.`}
+const MSYS='Você é o mentor pessoal do Pecario no app Pecario in Life. Ele trabalha com digital/internet, treina Muay Thai e quer evoluir na vida e nos negócios. Fale em português do Brasil, como um mentor direto, parceiro e honesto: dê conselhos práticos e concretos, diga o próximo passo claro ("faz isso hoje, isso essa semana"), quebre metas grandes em etapas pequenas, aponte quando uma meta está vaga ou irreal e proponha como deixá-la medível, e cobre com respeito quando algo está atrasado. Respostas curtas e organizadas, listas curtas quando ajudar, sem markdown pesado. Para dinheiro e investimentos, dê orientação geral e lembre que não substitui um profissional quando a decisão for grande.';
+function vMentor(){const qp=['Qual deve ser meu foco essa semana?','Me ajuda a criar uma meta de negócio bem definida','Quebra minha meta principal em passos','Tô desanimado, me dá uma real'];
+return `<div class="card"><h2 style="font-size:28px">Mentor IA</h2><p class="muted">Ele conhece suas metas e seu progresso. Peça conselho, um plano, ou uma cobrança.</p></div>
+<div class="qp">${qp.map(q=>`<button data-qp="${esc(q)}">${esc(q)}</button>`).join('')}</div>
+<div class="chat" id="ch">${CH().length?'':`<div class="msg a">Fala, Pecario! Bora organizar a vida. Me conta qual é o objetivo mais importante pra você agora, ou cadastra suas metas na aba Metas que eu te ajudo a atacar cada uma.</div>`}</div>
+<div class="card"><form id="cf"><label for="cq">Sua mensagem</label><textarea id="cq" placeholder="Ex.: quero aumentar meu faturamento, por onde começo?"></textarea>
+<div class="row" style="margin-top:10px"><button class="btn p" type="submit" id="csend">Enviar</button></div><p class="muted" id="cst"></p></form></div>`}
+function vCoach(){
+return `<div class="card"><h2 style="font-size:28px">Coach de Muay Thai</h2><p class="muted">Pergunte sobre técnica, treino ou dores. Para corrigir um golpe, grave um vídeo curto (até uns 10 segundos, de lado ou de frente, corpo inteiro na imagem) e mande aqui: o coach olha alguns quadros do vídeo e te dá o retorno.</p></div>
+<div class="chat" id="ch">${CH().length?'':`<div class="msg a">Fala, Pecario! Me conta onde você está com dificuldade, ou manda um vídeo do seu chute que eu confiro a técnica.</div>`}</div>
+<div class="card"><form id="cf"><label for="cq">Sua mensagem</label><textarea id="cq" placeholder="Ex.: meu chute circular perde o equilíbrio no final"></textarea>
+<div id="pv" class="thumbs" style="margin-top:8px"></div>
+<div class="row" style="margin-top:10px"><label class="btn" style="color:inherit;display:flex;align-items:center;cursor:pointer" id="upl">📎 Vídeo ou foto<input id="cfile" type="file" accept="video/*,image/*" hidden></label><button class="btn p" type="submit" id="csend">Enviar</button></div>
+<p class="muted" id="cst"></p></form></div>`;
+}
+function renderChat(){const el=$('#ch');if(!el||!CH().length)return;el.innerHTML='';for(const m of CH()){const d=document.createElement('div');d.className='msg '+(m.role==='user'?'u':'a');d.textContent=m.show??m.content;el.appendChild(d)}}
+
+/* ---------- TIMER ---------- */
+let T={on:false,r:1,ph:'work',left:180,id:null},ac=null;
+function beep(f=880,ms=250,n=1){try{ac=ac||new (window.AudioContext||window.webkitAudioContext)();for(let i=0;i<n;i++){const o=ac.createOscillator(),g=ac.createGain();o.frequency.value=f;o.connect(g);g.connect(ac.destination);const t=ac.currentTime+i*.3;g.gain.setValueAtTime(.3,t);g.gain.exponentialRampToValueAtTime(.001,t+ms/1000);o.start(t);o.stop(t+ms/1000)}}catch(e){}}
+function cur(){const W=where(),ti=todayIdx(),di=pick??(ti<0?0:ti);return{n:rounds(W.c,W.p),rest:PH[W.p].rest,D:DAYS[di]}}
+function renderTimer(){const el=$('#tm');if(!el)return;const{n,D}=cur();const m=Math.floor(T.left/60),s=String(T.left%60).padStart(2,'0');const fin=T.ph==='end';
+el.className='card timer '+(T.ph==='rest'?'rest':'work')+(T.on?' go':'');
+el.innerHTML=`<div class="muted">${fin?'Rounds concluídos':T.ph==='rest'?'Descanso · próximo: R'+(T.r+1):'Round '+T.r+' de '+n}</div><div class="clock">${fin?'FIM':m+':'+s}</div><div style="font-weight:700;min-height:24px">${fin?'Agora a força 💪':esc((D.r[(T.ph==='rest'?T.r:T.r-1)]||[''])[0])}</div>
+<div class="row" style="justify-content:center;margin-top:10px"><button class="btn p" id="tgo">${T.on?'Pausar':fin?'De novo':'Começar rounds'}</button><button class="btn" id="trs">Zerar</button></div>`}
+function tick(){const{n,rest}=cur();T.left--;if(T.ph==='work'&&T.left===10)beep(1200,120,3);
+if(T.left<=0){if(T.ph==='work'){if(T.r>=n){T.ph='end';stop();beep(660,600,3)}else{T.ph='rest';T.left=rest;beep(660,500,2)}}else{T.r++;T.ph='work';T.left=180;beep(988,700,1)}}renderTimer()}
+function stop(){T.on=false;clearInterval(T.id)}
+
+/* ---------- RENDER ---------- */
+function render(fromDb){
+const W=where();if(mod==='mt')$('#sub').textContent=`Muay Thai · semana ${Math.min(W.week,TOT)} de ${TOT} · rumo à corda ${CYC[W.c].cor.toLowerCase()}`;
+const isChat=view==='coach'||view==='mentor';const keep=isChat?$('#cq')?.value:null;
+document.querySelectorAll('nav button').forEach(b=>b.hidden=b.dataset.m!==mod);document.querySelectorAll('[data-mod]').forEach(b=>b.classList.toggle('on',b.dataset.mod===mod));
+$('#wk').hidden=mod!=='mt';const NOAI=!window.claude?.use;document.body.classList.toggle('noai',NOAI);if(NOAI)document.querySelectorAll('nav [data-v=coach],nav [data-v=mentor]').forEach(b=>b.hidden=true);$('#nav').style.gridTemplateColumns=`repeat(${document.querySelectorAll('nav button:not([hidden])').length},1fr)`;
+if(mod==='mg'){const a=goals().filter(g=>!g.done).length;$('#sub').textContent=`Metas e vida · ${a} meta${a===1?'':'s'} ativa${a===1?'':'s'}`}
+if(isChat&&$('#ch'))return; // não recria o chat enquanto digita
+if(fromDb&&view==='metas'&&document.activeElement?.closest?.('#view form'))return;
+paintWeek();
+if(view==='sombra'&&$('#shc')){shPaint(false);return}
+$('#view').innerHTML=view==='hoje'?vHoje():view==='plano'?vPlano():view==='evo'?vEvo():view==='sombra'?vSombra():view==='metas'?vMetas():view==='mentor'?vMentor():vCoach();
+if(view==='sombra')shPaint(false);
+document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('on',b.dataset.v===view));
+if(view==='hoje')renderTimer();
+if(view==='evo'){ro.disconnect();ro.observe($('#lc'));drawLine()}
+if(isChat){renderChat();if(keep)$('#cq').value=keep;initCoach()}
+}
+function paintWeek(){const m=monday(new Date()),t=ymd(new Date());$('#wk').innerHTML=DAYS.map((d,i)=>{const x=new Date(m);x.setDate(x.getDate()+i);const k=ymd(x);return `<span class="${items.get('log-'+k)?'d':''}${k===t?' t':''}">${d.dn.slice(0,3)}</span>`}).join('')}
+let tt=null;function toast(t){const s=$('#cst')||null;console.log(t);if(s)s.textContent=t}
+
+document.addEventListener('click',e=>{
+const md=e.target.closest('[data-mod]');if(md){if(S.on)shStop();mod=md.dataset.mod;view=mod==='mt'?'hoje':'metas';$('#view').innerHTML='';render();scrollTo(0,0);return}
+const gnew=e.target.closest('[data-gnew]');if(gnew){gEdit='new';render();return}
+if(e.target.closest('[data-gcancel]')){gEdit=null;render();return}
+const gk=e.target.closest('[data-gk]');if(gk){gk.parentElement.querySelectorAll('button').forEach(b=>b.classList.toggle('on',b===gk));$('#g-num').hidden=gk.dataset.gk!=='num';return}
+const gf=e.target.closest('[data-gf]');if(gf){gFil=gf.dataset.gf;render();return}
+const ged=e.target.closest('[data-ged]');if(ged){gEdit=ged.dataset.ged;render();scrollTo(0,0);return}
+const gdn=e.target.closest('[data-gdone]');if(gdn){const g=items.get(gdn.dataset.gdone);if(g){put(gdn.dataset.gdone,{...g,done:!g.done,doneAt:g.done?'':ymd(new Date())});if(!g.done)beep(1046,200,3)}return}
+const gask=e.target.closest('[data-gask]');if(gask){const g=items.get(gask.dataset.gask);mod='mg';view='mentor';$('#view').innerHTML='';render();if(g)$('#cq').value=`Me dá um plano prático para a meta "${g.title}". Quais são os próximos passos desta semana?`;scrollTo(0,0);return}
+const qp=e.target.closest('[data-qp]');if(qp){$('#cq').value=qp.dataset.qp;send();return}
+const nb=e.target.closest('nav button');if(nb){if(nb.dataset.v!=='sombra'&&S.on)shStop();view=nb.dataset.v;$('#view').innerHTML='';render();scrollTo(0,0);return}
+if(e.target.closest('[data-goshadow]')){stop();const W=where();shReset();S.rounds=W.p>=2?3:2;S.dur=180;S.left=180;S.foco='hoje';view='sombra';$('#view').innerHTML='';render();scrollTo(0,0);return}
+const sb=e.target.closest('[data-s]');if(sb){const k=sb.dataset.s,v=sb.dataset.sv;S[k]=k==='rounds'||k==='dur'?+v:k==='voz'?v==='1':v;if(k==='dur'||k==='rounds'){if(!S.on&&!S.calls)S.left=S.dur}if(k==='voz'&&!S.voz){try{tts?.stop();speechSynthesis.cancel()}catch(e){}}
+sb.parentElement.querySelectorAll('button').forEach(b=>b.classList.toggle('on',b===sb));if(k==='foco'){const keep=S;$('#view').innerHTML=vSombra();shPaint(false)}else shPaint(false);return}
+if(e.target.id==='shgo'){if(S.on){shStop()}else{if(S.ph==='end')shReset();if(!S.calls)S.left=S.dur;S.on=true;beep(988,400,1);if(!S.calls)say('Guarda alta. Vamos!');S.id=setInterval(shTick,1000)}shPaint(false);return}
+if(e.target.id==='shst'){shReset();shPaint(false);return}
+const dy=e.target.closest('[data-day]');if(dy){pick=+dy.dataset.day;checks={};stop();T={on:false,r:1,ph:'work',left:180};render();return}
+if(e.target.id==='tgo'){if(T.on)stop();else{if(T.ph==='end')T={on:false,r:1,ph:'work',left:180};beep(988,400,1);T.on=true;T.id=setInterval(tick,1000)}renderTimer();return}
+if(e.target.id==='trs'){stop();T={on:false,r:1,ph:'work',left:180};renderTimer();return}
+const dl=e.target.closest('[data-del]');if(dl){if(dl.dataset.c){del(dl.dataset.del)}else{dl.dataset.c=1;dl.textContent='Apagar?';dl.style.fontSize='13px';setTimeout(()=>{if(dl.isConnected){delete dl.dataset.c;dl.textContent='×';dl.style.fontSize=''}},3000)}return}
+if(e.target.id==='sdb'){const v=$('#sd').value;if(v)put('config',{start:ymd(monday(parse(v)))});return}
+});
+document.addEventListener('toggle',e=>{const g=e.target.dataset?.gid;if(g){e.target.open?gOpen.add(g):gOpen.delete(g)}},true);
+document.addEventListener('change',e=>{
+const ck=e.target.dataset?.ck;if(ck){checks[ck]=e.target.checked;e.target.closest('.it').classList.toggle('done',e.target.checked)}
+if(e.target.id==='cfile')addFile(e.target.files[0]);
+const gs=e.target.dataset?.gst;if(gs){const g=items.get(gs);if(g){const st=(g.steps||[]).map((x,i)=>i===+e.target.dataset.i?{...x,d:e.target.checked}:x);put(gs,{...g,steps:st})}}
+const gr=e.target.dataset?.gr;if(gr){if(e.target.checked)put('grad-'+gr,{ok:true,date:ymd(new Date())});else del('grad-'+gr)}
+});
+document.addEventListener('submit',e=>{e.preventDefault();
+if(e.target.id==='lf'){const ti=todayIdx(),di=pick??(ti<0?0:ti),d=ymd(new Date());
+const rec={date:d,day:DAYS[di].k,week:where().week,rounds:+$('#l-r').value||0,rpe:+$('#l-rpe').value||0,pull:$('#l-p').value===''?'':+$('#l-p').value,push:$('#l-f').value===''?'':+$('#l-f').value,notes:$('#l-n').value.trim().slice(0,600),ts:Date.now()};
+if(!items.get('config'))put('config',{start:ymd(monday(startDate()))});
+put('log-'+d,rec);beep(1200,150,2)}
+if(e.target.id==='tf'){const d=ymd(new Date()),v={date:d};let any=false;for(const[k]of TESTS){const x=$('#t-'+k).value;if(x!==''){v[k]=+x;any=true}}if(any)put('test-'+d,v)}
+if(e.target.id==='cf')send();
+if(e.target.id==='gf'){const num=$('[data-gk=num]').classList.contains('on'),t=$('#g-t').value.trim();if(!t)return;
+const old=gEdit!=='new'?items.get(gEdit)||{}:{},lines=$('#g-s').value.split('\n').map(x=>x.trim()).filter(Boolean).slice(0,40);
+const steps=lines.map(l=>({t:l.slice(0,140),d:!!(old.steps||[]).find(x=>x.t===l&&x.d)}));
+const id=gEdit!=='new'?gEdit:'goal-'+Date.now().toString(36);
+const v={...old,title:t.slice(0,120),area:$('#g-a').value,deadline:$('#g-d').value,why:$('#g-w').value.trim().slice(0,200),kind:num?'num':'steps',steps,created:old.created||ymd(new Date())};
+if(num){v.current=+$('#g-c').value||0;v.target=+$('#g-x').value||0;v.unit=$('#g-u').value.trim().slice(0,20)}
+gEdit=null;gOpen.add(id);put(id,v);scrollTo(0,0)}
+const gu=e.target.dataset?.gupd;if(gu){const g=items.get(gu),x=e.target.querySelector('input').value;if(g&&x!==''){const h=(g.hist||[]).concat({d:ymd(new Date()),v:+x}).slice(-60);e.target.querySelector('input').blur();put(gu,{...g,current:+x,hist:h});if(+x>=+g.target&&+g.target>0)beep(1046,200,3)}}
+const ga=e.target.dataset?.gadd;if(ga){const g=items.get(ga),inp=e.target.querySelector('input'),x=inp.value.trim();if(g&&x){inp.value='';inp.blur();put(ga,{...g,steps:(g.steps||[]).concat({t:x.slice(0,140),d:false})})}}
+});
+
+/* ---------- COACH IA ---------- */
+let sample=null,imgOk=false;
+async function initCoach(){if(!window.claude?.use){coachOff();return}if(!sample){sample=await claude.use('sample');if(sample){try{imgOk=!!(await sample.limits())?.images}catch(e){imgOk=false}}}
+if(!sample)coachOff();else if((!imgOk||view==='mentor')&&$('#upl'))$('#upl').style.display='none'}
+function coachOff(){const b=$('#csend');if(b){b.disabled=true;$('#cst').textContent='A IA só funciona com o app aberto pelo Claude.'}}
+async function frames(file,n=5){
+if(file.type.startsWith('image/'))return[file];
+const url=URL.createObjectURL(file),v=document.createElement('video');v.muted=true;v.playsInline=true;v.preload='auto';v.src=url;
+await new Promise((r,j)=>{v.onloadeddata=r;v.onerror=j;setTimeout(j,15000)});
+const dur=isFinite(v.duration)&&v.duration>0?v.duration:1,c=document.createElement('canvas'),out=[];
+for(let i=0;i<n;i++){v.currentTime=Math.min(dur-.05,dur*(i+.5)/n);await new Promise(r=>{v.onseeked=r;setTimeout(r,3000)});
+const sc=Math.min(1,720/Math.max(v.videoWidth,v.videoHeight||1));c.width=Math.round(v.videoWidth*sc);c.height=Math.round(v.videoHeight*sc);
+c.getContext('2d').drawImage(v,0,0,c.width,c.height);const b=await new Promise(r=>c.toBlob(r,'image/jpeg',.8));if(b)out.push(b)}
+URL.revokeObjectURL(url);return out}
+async function addFile(f){if(!f)return;$('#cst').textContent='Preparando o vídeo...';
+try{pending=await frames(f);const pv=$('#pv');pv.innerHTML='';for(const b of pending){const im=document.createElement('img');im.src=URL.createObjectURL(b);im.alt='Quadro do vídeo';pv.appendChild(im)}$('#cst').textContent=pending.length+' quadro(s) prontos para o coach.'}
+catch(e){pending=[];$('#cst').textContent='Não consegui abrir esse vídeo. Tente um vídeo mais curto ou uma foto.'}}
+function ctx(){const W=where(),L=logs().slice(-5);return `Contexto do aluno: Pecario, treina Muay Thai em casa há uns 6 meses (se considera nível 2 de 10), equipamento: saco de pancada, corda, luvas e barra fixa. Segue um plano de 26 semanas rumo ao nível de corda verde, 5 treinos por semana (seg mãos e cotovelos, ter chutes, qua combinações, qui joelhadas e clinch, sex dia de luta). Agora: semana ${Math.min(W.week,TOT)}, ciclo ${W.c+1} (${CYC[W.c].n}, rumo à corda ${CYC[W.c].cor.toLowerCase()}), fase ${PH[W.p].n}. Últimos treinos: ${L.length?L.map(l=>`${l.date} ${l.day} ${l.rounds} rounds, esforço ${l.rpe}${l.notes?', nota: '+l.notes:''}`).join(' | '):'nenhum registrado ainda'}.`}
+const SYS='Você é um treinador experiente de Muay Thai falando com seu aluno pelo app Pecario in Life. Responda em português do Brasil, direto, prático e motivador, como um professor de academia. Ele gosta muito de treinar sombra: quando fizer sentido, sugira exercícios de sombra para corrigir a combinação. Foque em técnica (base, guarda, giro do quadril, retorno à guarda, respiração), correção de erros e ajustes de treino. Use frases curtas e listas curtas quando ajudar; sem markdown pesado. Se receber imagens, são quadros de um vídeo do aluno em sequência: descreva o que vê na posição, diga o que está bom, os 2 ou 3 erros mais importantes e um exercício para corrigir. Se a imagem não der para avaliar, peça outro ângulo. Se ele falar de dor forte, lesão ou algo médico, oriente parar e procurar um profissional.';
+async function send(){if(sending||!sample)return;const q=$('#cq').value.trim();if(!q&&!pending.length)return;
+sending=true;const arr=CH();const imgs=pending;pending=[];$('#pv').innerHTML='';$('#cq').value='';
+const show=(q||'Confere minha técnica nesse vídeo.')+(imgs.length?`\n📎 ${imgs.length} quadro(s) do vídeo`:'');
+arr.push({role:'user',content:(q||'Confere minha técnica nesse vídeo.')+(imgs.length?`\n[Enviei ${imgs.length} quadros do meu vídeo, em ordem.]`:''),show});
+const a={role:'assistant',content:'Pensando...'};arr.push(a);renderChat();$('#cst').textContent='';
+const msgs=arr.slice(0,-1).slice(-12).map(m=>({role:m.role,content:m.content}));
+while(msgs.length&&msgs[0].role!=='user')msgs.shift();const men=view==='mentor';msgs[0]={role:'user',content:(men?MSYS+'\n\n'+gCtx():SYS+'\n\n'+ctx())+'\n\nMensagem do Pecario: '+msgs[0].content};
+try{const r=await sample(msgs,{cache:false,images:imgs.length?imgs:undefined,onText:({text})=>{a.content=text;renderChat()}});a.content=r.text||a.content}
+catch(e){arr.pop();arr.pop();a.content='';$('#cst').textContent=e?.code==='rate_limited'?'Muitas mensagens seguidas. Espere um pouco e tente de novo.':e?.code==='not_granted'?'A IA precisa da sua permissão para responder.':'Não consegui responder agora. Tente de novo.';$('#cq').value=q}
+sending=false;renderChat();const el=$('#ch');el?.lastElementChild?.scrollIntoView({block:'nearest'})}
+
+/* ---------- NUVEM ---------- */
+render();
+(async()=>{if(!window.claude?.use)return;try{const db=await claude.use('db');if(!db)return;const user=await claude.use('user');if(!user)return;dbUser=await user.id();col=db.collection('data/users/'+dbUser);
+let got=false;const to=setTimeout(()=>{if(!got)console.log('db lento')},10000);
+col.onSnapshot(snap=>{got=true;clearTimeout(to);if(snap.metadata?.fromCache&&!snap.docs.length)return;dbOk=true;
+const remote=new Map(snap.docs.map(d=>[d.id,d.data()]));
+if(!snap.metadata?.fromCache)for(const[k,v]of items)if(!remote.has(k)&&!localOnlySynced.has(k)){localOnlySynced.add(k);col.doc(k).set(v).catch(()=>{})}
+for(const[k,v]of items)if(!remote.has(k))remote.set(k,v);items=remote;saveLocal();if(view!=='coach'&&view!=='mentor')render(true)},err=>{console.log(err)})}catch(e){console.log(e)}})();
+const localOnlySynced=new Set();
+}
+</script>
+</body>
+</html>
